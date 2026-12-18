@@ -226,7 +226,8 @@ venv\Scripts\activate
 ### 3. Install Dependencies
 
 ```bash
-pip install Flask mysql-connector-python google-generativeai python-dotenv
+pip install -r requirements.txt
+
 ```
 
 ### 4. Configure MySQL
@@ -274,7 +275,7 @@ http://127.0.0.1:5000/
 
 A demonstration video of the application is available in the repository.
 
-[▶️ Watch the Success Journal Demo Video](./Success%20Journal%20and%202%20more%20pages%20-%20Personal%20-%20Microsoft_%20Edge%202024-12-19%2001-01-30.mp4)
+[▶️ Watch the Success Journal Demo Video](./demo.mp4)
 
 ---
 

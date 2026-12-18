@@ -1,0 +1,48 @@
+CREATE DATABASE IF NOT EXISTS assignment_tracker;
+USE assignment_tracker;
+
+CREATE TABLE IF NOT EXISTS assignments (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(255) NOT NULL,
+    description TEXT,
+    due_date DATE
+);
+
+CREATE TABLE IF NOT EXISTS notes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(255) NOT NULL,
+    content TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS daily_todo (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    task VARCHAR(255) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS weekly_planner (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    date DATE NOT NULL,
+    task VARCHAR(255) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS sleep_tracker (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    date DATE NOT NULL,
+    sleep_hours DECIMAL(4,2) NOT NULL,
+    sleep_quality VARCHAR(100)
+);
+
+CREATE TABLE IF NOT EXISTS water_tracker (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    date DATE NOT NULL,
+    amount DECIMAL(8,2) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS exercise_tracker (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    date DATE NOT NULL,
+    workout VARCHAR(255) NOT NULL,
+    duration INT NOT NULL,
+    notes TEXT
+);
